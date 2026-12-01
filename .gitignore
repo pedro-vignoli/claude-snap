@@ -1,0 +1,25 @@
+# Segredos
+.env
+.env.*
+
+# Capturas de tela (nunca subir prints)
+*.png
+*.jpg
+*.jpeg
+snaps/
+.claude_snaps/
+
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / SO
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
